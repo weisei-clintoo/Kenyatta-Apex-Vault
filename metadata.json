@@ -1,0 +1,6 @@
+{
+  "name": "Kenyatta & Apex Vault",
+  "description": "Real-time digital banking ledger with Safaricom Lipa Na M-Pesa Online STK Push integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
